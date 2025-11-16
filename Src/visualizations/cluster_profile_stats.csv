@@ -1,0 +1,8 @@
+,age,age,annual_income,annual_income,spending_score,spending_score,purchase_frequency,purchase_frequency,avg_transaction_value,avg_transaction_value,total_purchase,total_purchase
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+cluster,,,,,,,,,,,,
+0,42.61,14.03,59945.7,18673.11,48.68,27.62,5.03,2.34,122.02,40.85,24.84,4.86
+1,44.97,13.27,49477.15,16840.33,78.61,14.36,5.95,2.62,98.98,40.53,24.65,4.95
+2,43.71,14.42,89253.72,10976.99,82.28,12.55,11.83,3.44,238.04,52.26,25.0,4.88
+3,29.52,7.47,62370.79,19088.73,35.23,21.6,4.85,2.18,122.71,39.48,25.21,5.05
+4,57.29,7.53,61997.95,18849.61,31.85,19.67,4.8,2.16,121.26,40.49,25.13,4.91
